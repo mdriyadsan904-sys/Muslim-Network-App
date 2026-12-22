@@ -1,0 +1,51 @@
+name: Publish APK
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip project
+        run: |
+          mkdir -p /tmp/src
+          unzip -q "untitled (1).zip" -d /tmp/src
+          PKG=$(find /tmp/src -name package.json -not -path "*/node_modules/*" | awk '{print length, $0}' | sort -n | head -1 | cut -d' ' -f2-)
+          cp -r "$(dirname "$PKG")"/. .
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Install dependencies
+        run: |
+          npm install
+          if ! grep -q '"@capacitor/android"' package.json; then npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7; fi
+      - name: Build web app
+        run: npm run build
+      - name: Sync Android
+        run: |
+          if [ ! -f capacitor.config.json ]; then npx cap init "Muslim Network" com.muslimnetwork.app --web-dir dist; fi
+          if [ ! -d android ]; then npx cap add android; fi
+          npx cap sync android
+      - name: Build APK
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk Muslim-Network-v1.1.apk
+          cat > notes.md <<'EOF'
+          আলহামদুলিল্লাহ! Muslim Network app-এর নতুন version 🌙
+          🔥 Live Quiz প্রতিযোগিতা ও leaderboard
+          📞 Voice ও Video Call
+          📖 Quran ও Hadith
+          🕌 নামাজের সময় ও কিবলা
+          📿 তসবিহ
+          নিচের Muslim-Network-v1.1.apk ফাইলটি download করে install করুন।
+          EOF
+          gh release create v1.1 Muslim-Network-v1.1.apk --title "Muslim Network v1.1" --notes-file notes.md || gh release upload v1.1 Muslim-Network-v1.1.apk --clobber
