@@ -1,7 +1,7 @@
 {
-  "versionName": "3.7",
-  "versionCode": 28,
+  "versionName": "3.8",
+  "versionCode": 29,
   "downloadUrl": "https://github.com/mdriyadsan904-sys/Muslim-Network-App/releases/download/v1.1/Muslim-Network-v1.1.apk",
-  "notesBn": "নতুন হোম পেজ: ৪ নম্বর ডিজাইন, সব বাংলায়",
+  "notesBn": "ভিডিও ছোট উইন্ডোতে চলবে (PiP), বের হলেও থামবে না",
   "notesEn": "Islamic Reels and smooth video on slow internet."
 }
