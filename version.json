@@ -1,7 +1,7 @@
 {
-  "versionName": "4.5",
-  "versionCode": 36,
+  "versionName": "4.6",
+  "versionCode": 37,
   "downloadUrl": "https://github.com/mdriyadsan904-sys/Muslim-Network-App/releases/download/v1.1/Muslim-Network-v1.1.apk",
-  "notesBn": "সব option যাচাই করে ঠিক করা: ক্রিকেট, রিলস, কুরআন, নামাজ",
-  "notesEn": "Islamic Reels and smooth video on slow internet."
+  "notesBn": "বাংলা ঠিক করা, আয়াত-হাদিসের সুরের voice, ক্রিকেট মজবুত, পয়েন্ট টেবিল ও সময় ঠিক করা",
+  "notesEn": "Bengali fixes, daily ayah/hadith voice, sturdier cricket, points table and time fixes."
 }
