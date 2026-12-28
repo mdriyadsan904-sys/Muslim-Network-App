@@ -1,7 +1,7 @@
 {
-  "versionName": "4.8",
-  "versionCode": 39,
+  "versionName": "4.9",
+  "versionCode": 40,
   "downloadUrl": "https://github.com/mdriyadsan904-sys/Muslim-Network-App/releases/download/v1.1/Muslim-Network-v1.1.apk",
-  "notesBn": "app এখন fast, hang কম; আজকের নতুন Islamic short; অন্য Android ফোনে install ঠিক করার signing fix",
-  "notesEn": "Faster app with less hanging, today's new Islamic short, signing fix for installs on other Android phones"
+  "notesBn": "app খোলার সময় আটকে থাকার সমস্যা ঠিক করা হয়েছে; app আরও স্থির",
+  "notesEn": "Fix for the app getting stuck on the opening screen; more stable app"
 }
