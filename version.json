@@ -1,7 +1,7 @@
 {
-  "versionName": "4.6",
-  "versionCode": 37,
+  "versionName": "4.7",
+  "versionCode": 38,
   "downloadUrl": "https://github.com/mdriyadsan904-sys/Muslim-Network-App/releases/download/v1.1/Muslim-Network-v1.1.apk",
-  "notesBn": "বাংলা ঠিক করা, আয়াত-হাদিসের সুরের voice, ক্রিকেট মজবুত, পয়েন্ট টেবিল ও সময় ঠিক করা",
-  "notesEn": "Bengali fixes, daily ayah/hadith voice, sturdier cricket, points table and time fixes."
+  "notesBn": "ক্রিকেট ছোট থেকে বড় সব খেলা একবার করে, staff-এ শুধু coach, নামাজের সময় ঠিক, ভিডিও ads/repeat বন্ধ, account বদলানো ঠিক, fingerprint/face/PIN/pattern/password lock",
+  "notesEn": "Cricket all matches small to big once each, coaches-only support staff, prayer times fixed, video ads/repeats removed, account switching fixed, fingerprint/face/PIN/pattern/password lock"
 }
