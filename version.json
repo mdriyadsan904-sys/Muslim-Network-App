@@ -1,6 +1,6 @@
 {
-  "versionName": "5.0",
-  "versionCode": 41,
+  "versionName": "5.1",
+  "versionCode": 42,
   "downloadUrl": "https://github.com/mdriyadsan904-sys/Muslim-Network-App/releases/download/v1.1/Muslim-Network-v1.1.apk",
   "notesBn": "Call screen নতুন সাজানো হয়েছে; call দিলে ring বাজবে, call এলে ringtone ও vibration হবে",
   "notesEn": "New call screen; ringback when calling, ringtone and vibration for incoming calls"
