@@ -1,7 +1,7 @@
 {
-  "versionName": "5.2",
-  "versionCode": 43,
+  "versionName": "5.3",
+  "versionCode": 44,
   "downloadUrl": "https://github.com/mdriyadsan904-sys/Muslim-Network-App/releases/download/v1.1/Muslim-Network-v1.1.apk",
-  "notesBn": "নতুন বছরের শুভেচ্ছা ব্যানার হোমে যোগ হয়েছে; Messenger-এ guest অবস্থায় ফিরে যাওয়ার বোতাম ঠিক করা হয়েছে",
-  "notesEn": "New Year greeting banner added to Home; back button fixed for guests in Messenger"
+  "notesBn": "ইনবক্সে মেসেজ না যাওয়ার সমস্যা ঠিক করা হয়েছে; নতুন short, কুরআন কার্ড ছোট, এশার সময় রাত লেখা",
+  "notesEn": "Fixed inbox messages not sending; new short, compact Quran cards, Isha shown as night"
 }
